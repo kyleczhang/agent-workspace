@@ -4,7 +4,7 @@ This file provides guidance to AI coding agents working in this repository.
 
 ## Overview
 
-Personal configuration for the terminal environment the user runs AI coding agents in. There is no application code — the deliverables are per-tool config files plus the shell scripts that install them. `CLAUDE.md` is just a pointer to this file.
+This repository contains the current Ghostty configuration and a Herdr v0.9.5 terminal configuration kept for reference. There is no application code — the deliverables are per-tool config files plus the shell scripts that install them. `CLAUDE.md` is just a pointer to this file.
 
 Each tool lives in its own top-level folder with its own `install.sh`. The root `install.sh` only dispatches to those: it runs `<tool>/install.sh` for each tool named on the command line (default: `ghostty herdr`), and when run via `curl` with no checkout it first downloads the repo tarball into a temp dir. A new tool gets a folder with an `install.sh`; add it to `DEFAULT_TOOLS` in the root script only if it should install by default.
 
@@ -25,9 +25,9 @@ Each tool folder has its own `AGENTS.md` (with a `CLAUDE.md` pointer) covering i
 
 When adding a tool folder, give it the same pair.
 
-## claude/, codex/
+## Scope
 
-Placeholders; the user will add these configs themselves. Never commit credentials or account state (`~/.claude.json`, `~/.codex/auth.json`).
+Only Ghostty and Herdr have top-level tool configs. The optional Claude Code theme belongs in `themes/herdr-ink/`. Never commit credentials or account state.
 
 ## themes/herdr-ink/
 
